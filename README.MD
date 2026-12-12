@@ -149,10 +149,6 @@ A hand-coded developer portfolio with a 3D avatar (Three.js), animated particle 
 
 ---
 
-## 🏅 Certifications
-
-- **Google AI Essentials** (Professional Certificate, 2026)
-
 ---
 
 ## 📈 Learning Roadmap
