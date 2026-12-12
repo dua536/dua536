@@ -1,8 +1,8 @@
 <h1 align="center">Dua Izhar Memon</h1>
-<h3 align="center">Software Engineering Student · Karachi, Pakistan 🇵🇰</h3>
+<h3 align="center">Software Engineering Student · NED University · Karachi, Pakistan 🇵🇰</h3>
 
 <p align="center">
-  Building secure, well-structured full-stack software, from ML-powered threat detection to hardened web platforms.
+  Building secure, well-structured full-stack software, from ML-powered threat detection to e-commerce and exam platforms.
 </p>
 
 <p align="center">
@@ -18,12 +18,13 @@
 
 ## 👩‍💻 About Me
 
-I am a Software Engineering student focused on **full-stack development, machine learning, and cybersecurity**. I build projects where security is part of the design from the start: input validation, rate limiting, authentication, and abuse resistance.
+I am a Software Engineering student at **NED University** focused on **full-stack development, machine learning, and cybersecurity**. I build projects where security is part of the design from the start: input validation, rate limiting, authentication, and abuse resistance.
 
-- 🎓 Studying **Software Engineering**
+- 🎓 Studying **Software Engineering** at NED University
 - 🔐 Building **AI-based threat detection** with machine learning
-- 🌐 Developing **secure, tenant-isolated web platforms**
+- 🛒 Developing **full-stack web platforms** with REST APIs and databases
 - 🧪 Writing **unit tests and attack simulations** to verify defenses
+- 🏅 **Google AI Essentials** certified
 - 🤝 Open to collaboration and open-source contributions
 
 ---
@@ -44,6 +45,36 @@ A full-stack security platform that detects malicious network traffic and danger
 
 🔗 [View Repository](https://github.com/dua536/AI-BASED-INTRUSION-SYSTEM)
 
+### 🛒 CARTZEN: Full-Stack E-Commerce Platform
+An e-commerce platform with a customer storefront and a powerful admin dashboard.
+
+- 🛍️ **Storefront:** product browsing by category and brand, wishlist, cart, checkout, and reviews
+- 💳 **Payments:** multiple payment methods with an in-app wallet and coupon support
+- 🚚 **Order tracking** through delivery stages, with delivery partner management
+- 🛠️ **Admin dashboard:** manage products, brands, images, coupons, payments, wallets, and orders
+- 🔐 **JWT authentication** with role-based access (admin-only routes protected by middleware)
+- 🏗️ **Clean MVC-style backend** (routes → controllers → models) with Redux state management
+
+**Stack:** React · Redux Toolkit · Node.js · Express · PostgreSQL · JWT
+
+🔗 [View Repository](https://github.com/dua536/CARTZEN)
+
+### 🎓 CampusCert: Secure Online Examination Platform *(Team Project)*
+A SaaS examination platform for universities, covering exam creation, question banks, live exam attempts, automatic grading, and integrity monitoring.
+
+- 🏢 **Multi-organization** support with JWT authentication and role-based access
+- 📝 **Exam management:** creation, configuration, and scheduling
+- 🗂️ **Question bank** with bulk CSV/Excel import and random selection
+- 🤖 **AI-assisted question generation** (Groq LLM) with an examiner approval workflow
+- ✍️ **Student portal:** timed exams with autosave and a results view
+- ✅ **Automatic grading** and result computation, with CSV export for admins
+- 🛡️ **Integrity monitoring:** security event detection, with freeze, resume, and terminate controls
+- 📊 **Examiner control room** with analytics and audit trail
+
+**Stack:** React 18 · Vite · FastAPI · SQLAlchemy · PostgreSQL · Alembic · JWT · Docker
+
+🔗 [View Repository](https://github.com/dua536/CAMPUS-CERT)
+
 ### 🧩 Widget Platform
 Define a widget, get a one-line `<script>` snippet, embed it on any external site, and have submissions flow back captured, enriched, spam-filtered, and shown on a dashboard.
 
@@ -59,10 +90,12 @@ Define a widget, get a one-line `<script>` snippet, embed it on any external sit
 
 🔗 [View Repository](https://github.com/dua536/WIDGET-PLATFORM)
 
-### 🎓 CampusCert
-A platform for issuing and verifying campus certificates and achievements digitally.
+### 🌐 Personal Portfolio
+A hand-coded developer portfolio with a 3D avatar (Three.js), animated particle canvas, and a glassmorphism UI, built with no frameworks.
 
-🔗 [View Repository](https://github.com/dua536/CAMPUSCERT-REPO-NAME)
+**Stack:** HTML · CSS · Vanilla JavaScript · Three.js
+
+🔗 [Live Site](https://dua536.github.io/MY-Website-Protoflio/) · [Repository](https://github.com/dua536/MY-Website-Protoflio)
 
 ---
 
@@ -78,33 +111,47 @@ A platform for issuing and verifying campus certificates and achievements digita
 **Frontend**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 
 **Backend & Databases**
 
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
-**AI / Machine Learning**
+**AI, Automation & Data**
 
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=flat-square&logo=uipath&logoColor=white)
 
 **Testing & Tools**
 
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 **Core Concepts**
 
-`Machine Learning` · `API Security` · `Authentication (JWT)` · `Rate Limiting` · `Input Validation` · `REST APIs` · `Data Structures` · `Algorithms` · `Version Control`
+`Machine Learning` · `REST APIs` · `API Security` · `JWT Authentication` · `Rate Limiting` · `Input Validation` · `Data Structures` · `Algorithms` · `RPA` · `Version Control`
+
+---
+
+## 🏅 Certifications
+
+- **Google AI Essentials** (Professional Certificate, 2026)
 
 ---
 
@@ -115,6 +162,7 @@ A platform for issuing and verifying campus certificates and achievements digita
 - [x] Full-stack projects with databases
 - [x] Machine learning for security (RandomForest, NSL-KDD)
 - [x] API hardening and security testing
+- [x] Team project with CI and Docker (CampusCert)
 - [x] Personal portfolio website
 - [ ] Deep learning for intrusion detection
 - [ ] Cloud deployment & CI/CD
@@ -151,3 +199,4 @@ I'm happy to connect with developers, learn from others, and collaborate on proj
 
 <p align="center">
   <i>Secure code. Smart systems. Continuous learning.</i> ⭐
+</p>
