@@ -34,10 +34,6 @@ I am a Software Engineering student at **NED University** focused on **full-stac
 ### ⚙️ NEXORA: Intelligent Automation Suite
 A Windows desktop automation and file-management platform that organizes files, renames them in bulk, runs rules on new files, schedules tasks and creates verified backups, all offline and with one-click undo.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/dua536/Nexora/main/docs/screenshots/nexora-dashboard.png" alt="NEXORA dashboard" width="90%" />
-</p>
-
 - 🗂️ **File Organizer and Bulk Renamer** with a preview before anything changes
 - 👁️ **Folder Monitor and Rule Builder** that apply rules the moment new files arrive
 - ⏰ **Scheduler** for daily, weekly or custom tasks
