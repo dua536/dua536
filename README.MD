@@ -31,6 +31,26 @@ I am a Software Engineering student at **NED University** focused on **full-stac
 
 ## 🚀 Featured Projects
 
+### ⚙️ NEXORA: Intelligent Automation Suite
+A Windows desktop automation and file-management platform that organizes files, renames them in bulk, runs rules on new files, schedules tasks and creates verified backups, all offline and with one-click undo.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dua536/Nexora/main/docs/screenshots/nexora-dashboard.png" alt="NEXORA dashboard" width="90%" />
+</p>
+
+- 🗂️ **File Organizer and Bulk Renamer** with a preview before anything changes
+- 👁️ **Folder Monitor and Rule Builder** that apply rules the moment new files arrive
+- ⏰ **Scheduler** for daily, weekly or custom tasks
+- 💾 **Backup Manager** with verified backups
+- ↩️ **Operation journal** with one-click undo for moves and renames
+- 🛡️ **Safe by design:** no overwriting, no deleting, protected system folders, path-traversal blocking
+- 🤖 **Optional AI assistant** (Groq LLM) that turns plain language into rules you review before saving, with keys kept in the Windows Credential Manager
+- 🧪 **150+ automated tests** covering backend and headless GUI
+
+**Stack:** Python 3.12 · PySide6 · SQLAlchemy · SQLite · watchdog · APScheduler · pytest
+
+🔗 [View Repository](https://github.com/dua536/Nexora)
+
 ### 🛡️ CyberSentrix: AI-Based Intrusion & Threat Detection System
 A full-stack security platform that detects malicious network traffic and dangerous files using machine learning, explains each verdict in plain language, and gives admins a live console to spot compromised accounts.
 
